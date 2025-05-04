@@ -39,7 +39,7 @@ Sometime read the config file in the `assets/default` folder.
 
 1. Exit aviutl temporarily.
 2. Open `plugins\ultimate\ui\Ultimate Plugin configurations.html_local`file.
-	* `.html_local` files must be run under [『Local Web Apps』] (./contents/utils/local_web_app.html).
+	* `.html_local` files must be run under [『Local Web Apps』](./contents/utils/local_web_app.html).
 3. Or edit `config/ultimate.auf.json` in a text editor.
 	* If the file does not exist, the one in the `config/default` folder <br>
 	Copy to the `config` folder and edit it.
