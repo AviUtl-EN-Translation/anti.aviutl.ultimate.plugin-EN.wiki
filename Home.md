@@ -39,7 +39,7 @@ Sometime read the config file in the `assets/default` folder.
 
 1. Exit aviutl temporarily.
 2. Open `plugins\ultimate\ui\Ultimate Plugin configurations.html_local`file.
-	* `.html_local` files must be run under [『Local Web Apps』](./contents/utils/local_web_app.html).
+	* `.html_local` files must be run under [『Local Web Apps』](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Local-Web-App).
 3. Or edit `config/ultimate.auf.json` in a text editor.
 	* If the file does not exist, the one in the `config/default` folder <br>
 	Copy to the `config` folder and edit it.
@@ -64,7 +64,7 @@ Sometime read the config file in the `assets/default` folder.
 | Internal Name | Common Name | Function |
 |:---|:---|:---|
 | [install](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Install) | Install | Install the Ultimate Plugin. |
-| [local_web_app](./contents/utils/local_web_app.html) | Local Web App | Used to open the `.local_html` file. |
+| [local_web_app](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Local-Web-App) | Local Web App | Used to open the `.local_html` file. |
 
 ## 🚀List of add-ins
 
