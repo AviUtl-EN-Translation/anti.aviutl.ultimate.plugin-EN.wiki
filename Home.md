@@ -38,71 +38,70 @@ Sometime read the config file in the `assets/default` folder.
 ### 📝ultimate.auf.json
 
 1. Exit aviutl temporarily.
-1. Open `plugins\ultimate\ui\Ultimate Plugin configurations.html_local`file.
+2. Open `plugins\ultimate\ui\Ultimate Plugin configurations.html_local`file.
 	* `.html_local` files must be run under [『Local Web Apps』] (./contents/utils/local_web_app.html).
-1. Or edit `config/ultimate.auf.json` in a text editor.
-	* ファイルが存在しない場合は`config/default`フォルダにあるものを<br>
-	`config`フォルダにコピーしてから編集してください。
-	* `python_file_name` ✏️python312.dllのパスを指定します。
-		* ✏️デフォルトでは`ultimate.auf`からの相対パスで<br>
-		`ultimate/assets/python32/python312.dll`を読み込むようになっています。
-		* ✏️システムに存在するPython(32bit版)を使用する場合はこの値を空文字列に書き換えてください。
+3. Or edit `config/ultimate.auf.json` in a text editor.
+	* If the file does not exist, the one in the `config/default` folder <br>
+	Copy to the `config` folder and edit it.
+	* `python_file_name` ✏️Specifies the path for python312.dll.
+		* ✏️By default, the relative path from `ultimate.auf`<br>
+		Load `ultimate/assets/python32/python312.dll`.
+		* ✏️If you are using Python (32-bit version) present on your system, rewrite this value to an empty string.
 	* `addin`
 		* `active`
-			* ✏️`true`にするとそのアドインが読み込まれます。
-			* ✏️`false`にするとそのアドインは読み込まれません。
+			* ✏️`true', reads the add-in.
+			* ✏️`false`, the add-in is not read.
 		* `name`
-			* ✏️アドインの名前です。
+			* ✏️Name of the add-in.
 		* `args`
-			* ✏️アドインに与える引数です。
-			* ✏️主に開発者用のオプションです。
-			* ✏️デバッグバージョンで`debug`を与えるとデバッグトレースが有効になります。
-1. aviutlを起動します。
+			* ✏️Arguments to add-in.
+			* ✏️It is primarily an option for developers.
+			* ✏️If you give the debug version `debug`, debug tracing is enabled.
+4. Start aviutl.
 
-## 🚀ユーティリティの一覧
+## 🚀List of Utility
 
-| 内部名 | 一般名 | 機能 |
+| Internal Name | Common Name | Function |
 |:---|:---|:---|
-| [install](./contents/utils/install.html) | インストーラ | アルティメットプラグインをインストールします。 |
-| [local_web_app](./contents/utils/local_web_app.html) | ローカルウェブアプリ | `.local_html`ファイルを開くのに使用します。 |
+| [install](./contents/utils/install.html) | Install | Install the Ultimate Plugin. |
+| [local_web_app](./contents/utils/local_web_app.html) | Local Web App | Used to open the `.local_html` file. |
 
-## 🚀アドインの一覧
+## 🚀List of add-ins
 
-| 内部名 | 一般名 | 機能 |
+| Internal Name | Common Name | Function |
 |:---|:---|:---|
-| [dark](./contents/addin/dark.html) | ダークモード化 | aviutlをダークモード化します。 |
-| [workspace](./contents/addin/workspace.html) | ワークスペース化 | aviutlをワークスペース化します。 |
-| [filer](./contents/addin/filer.html) | ファイラ | aviutl内でエクスプローラを表示します。 |
-| [reboot](./contents/addin/reboot.html) | リブート | aviutlを再起動するなどの特殊なコマンドを実行します。 |
-| [item_copy](./contents/addin/item_copy.html) | アイテムコピー | タイムラインの選択アイテムをexoファイルに保存します。 |
-| [item_wave](./contents/addin/item_wave.html) | アイテム波形 | タイムラインアイテム内に音声波形を表示します。 |
-| [audio_visualizer](./contents/addin/audio_visualizer.html) | 音声視覚化 | 再生中の音声をブラウザ(WebView2)で視覚化します。 |
-| [settings_browser](./contents/addin/settings_browser.html) | 設定ブラウザ | 選択アイテムの設定をブラウザ(WebView2)で表示します。 |
-| [selector](./contents/addin/selector.html) | セレクタ | カスタムオブジェクトをリストから配置できるようにします。 |
-|---|---|---|
-| [filter_copy](./contents/addin/filter_copy.html) | フィルタコピー | 設定ダイアログのフィルタをコピペできるようにします。 |
-| [filter_drag](./contents/addin/filter_drag.html) | フィルタドラッグ | 設定ダイアログのフィルタをドラッグで移動できるようにします。 |
-| [dirty_check](./contents/addin/dirty_check.html) | 終了確認 | 終了する前にプロジェクトの変更を確認します。 |
-| [output_check](./contents/addin/output_check.html) | 出力確認 | 動画を出力する前に設定を確認します。 |
-| [text_drop](./contents/addin/text_drop.html) | テキストドロップ | ドラッグアンドドロップでテキストオブジェクトを作成します。 |
-| [text_split](./contents/addin/text_split.html) | テキスト分解 | テキストオブジェクトを文字毎に別々のオブジェクトに分解します。 |
-| [item_align](./contents/addin/item_align.html) | アイテム整列 | タイムラインのアイテムを整列します。 |
-| [image_export](./contents/addin/image_export.html) | 画像エクスポート | 現在のフレームまたは選択アイテムを画像としてエクスポートします。 |
-| [scene_select](./contents/addin/scene_select.html) | シーン選択 | シーンをボタンで選択できるようにします。 |
-| [ease_select](./contents/addin/ease_select.html) | イージング選択 | イージングをGUIで選択できるようにします。 |
-| [zoom_select](./contents/addin/zoom_select.html) | ズーム選択 | タイムラインのズーム値をボタンで選択できるようにします。 |
-| [font_tree](./contents/addin/font_tree.html) | フォントツリー | フォントをツリーコントロールから選択できるようにします。 |
-| [font_preview](./contents/addin/font_preview.html) | フォントプレビュー | フォントのプレビューを確認しながら選択できるようにします。 |
-| [font_select](./contents/addin/font_select.html) | フォント選択 | カスタムメニューからフォントを選択できるようにします。 |
-| [note](./contents/addin/note.html) | メモ帳 | aviutl内にリッチエディットコントロールを表示します。 |
-| [clipboard_viewer](./contents/addin/clipboard_viewer.html) | クリップボード画像表示 | クリップボードにコピーされた画像を表示します。 |
-| [one_for_text](./contents/addin/one_for_text.html) | テキスト一括編集 | テキストオブジェクトのテキストを一括編集できるようにします。 |
-|---|---|---|
-| [namecage](./contents/addin/namecage.html) | アイテム名常時表示 | アイテム名がタイムラインから出ないようにします。 |
-| [last_frame](./contents/addin/last_frame.html) | 最終フレーム自動調整 | 最終フレームを自動的に調整します。 |
-| [color_code](./contents/addin/color_code.html) | カラーコード追加 | 「色の選択」ダイアログにカラーコードを追加します。 |
-| [editbox_tweaker](./contents/addin/editbox_tweaker.html) | エディットボックス微調整 | エディットボックスの挙動を微調整します。 |
-| [exedit_tweaker](./contents/addin/exedit_tweaker.html) | 拡張編集微調整 | 拡張編集の挙動を微調整します。 |
-| [dialog_position](./contents/addin/dialog_position.html) | ダイアログ位置調整 | ダイアログがモニター外に表示されないように調整します。 |
-| [dialog_size](./contents/addin/dialog_size.html) | ダイアログサイズ調整 | DPIに合わせてダイアログのサイズを調整します。 |
-| [optima](./contents/addin/optima.html) | 最適化 | aviutl等の一部の処理を最適化します。 |
+| [dark](./contents/addin/dark.html) | Dark Mode | Converts AviUtl to dark mode. |
+| [workspace](./contents/addin/workspace.html) | Work Space | Converts AviUtl into a workspace. |
+| [filer](./contents/addin/filer.html) | Filer | Displays an explorer within AviUtl. |
+| [reboot](./contents/addin/reboot.html) | Reboot | Executes special commands such as restarting AviUtl. |
+| [item_copy](./contents/addin/item_copy.html) | Item Copy | Saves selected timeline items as an exo file. |
+| [item_wave](./contents/addin/item_wave.html) | Item Wave | Displays audio waveform within timeline items. |
+| [audio_visualizer](./contents/addin/audio_visualizer.html) | Audio Visualizer | Visualizes the audio during playback using a browser (WebView2). |
+| [settings_browser](./contents/addin/settings_browser.html) | Setting Browser | Displays selected item settings in a browser (WebView2). |
+|:---|:---|:---|
+| [filter_copy](./contents/addin/filter_copy.html) | Filter Copy | Enables copy-paste of filters in the settings dialog. |
+| [filter_drag](./contents/addin/filter_drag.html) | Filter Drag | Allows filters in the settings dialog to be moved by dragging. |
+| [dirty_check](./contents/addin/dirty_check.html) | Dirty Check | Checks for changes to the project before exiting. |
+| [output_check](./contents/addin/output_check.html) | Output Check | Checks settings before exporting the video. |
+| [text_drop](./contents/addin/text_drop.html) | Text Drop | Creates text objects by drag-and-drop. |
+| [text_split](./contents/addin/text_split.html) | Text Split | Splits text objects into separate objects per character. |
+| [item_align](./contents/addin/item_align.html) | Item Align | Aligns items on the timeline. |
+| [image_export](./contents/addin/image_export.html) | Image Export | Exports the current frame or selected items as images. |
+| [scene_select](./contents/addin/scene_select.html) | Scene Select | Allows scenes to be selected using buttons. |
+| [ease_select](./contents/addin/ease_select.html) | Easing Select | Allows selection of easing via GUI. |
+| [zoom_select](./contents/addin/zoom_select.html) | Zoom Select | Allows zoom level of the timeline to be selected with buttons. |
+| [font_tree](./contents/addin/font_tree.html) | Font Tree | Allows fonts to be selected from a tree control. |
+| [font_preview](./contents/addin/font_preview.html) | Font Preview | Allows font selection while previewing them. |
+| [font_select](./contents/addin/font_select.html) | Font Select | Allows font selection from a custom menu. |
+| [note](./contents/addin/note.html) | Note | Displays a rich edit control within AviUtl. |
+| [clipboard_viewer](./contents/addin/clipboard_viewer.html) | Clipboard Viewer | Displays images copied to the clipboard. |
+| [one_for_text](./contents/addin/one_for_text.html) | Edit Text Batch | Allows batch editing of text in text objects. |
+|:---|:---|:---|
+| [namecage](./contents/addin/namecage.html) | NameCage | Prevents item names from going out of the timeline. |
+| [last_frame](./contents/addin/last_frame.html) | Auto-adjust Last Frame | Automatically adjusts the last frame. |
+| [color_code](./contents/addin/color_code.html) | Color Code | Adds color code input to the color selection dialog. |
+| [editbox_tweaker](./contents/addin/editbox_tweaker.html) | Editbox Tweaker | Fine-tunes the behavior of edit boxes. |
+| [exedit_tweaker](./contents/addin/exedit_tweaker.html) | Exedit Tweaker | Fine-tunes the behavior of the extended editor. |
+| [dialog_position](./contents/addin/dialog_position.html) | Dialog Position | Adjusts dialogs to not appear outside the monitor. |
+| [dialog_size](./contents/addin/dialog_size.html) | Dialog Size | Adjusts dialog size according to DPI. |
+| [optima](./contents/addin/optima.html) | Optimization | Optimizes some processes such as those in AviUtl. |
