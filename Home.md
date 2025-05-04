@@ -13,7 +13,7 @@
 
 1. Download the [Ultimate Plugin](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/releases/latest/).
 2. Copy the `plugins' folder in the zip into the `aviutl folder'.
-	* Alternatively, install the new version using `install.exe' in the zip. [How to use install.exe here](./contents/utils/install.html)
+	* Alternatively, install the new version using `install.exe' in the zip. See how to use install.exe [here.](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Install)
 3. [`Download Python Execution Environment`](https://github.com/hebiiro/anti.aviutl.ultimate.plugin/releases/tag/r36).
 4. Copy the `plugins` folder in the zip of `python execution environment` into the `aviutl folder`.
 
@@ -63,7 +63,7 @@ Sometime read the config file in the `assets/default` folder.
 
 | Internal Name | Common Name | Function |
 |:---|:---|:---|
-| [install](./contents/utils/install.html) | Install | Install the Ultimate Plugin. |
+| [install](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Install) | Install | Install the Ultimate Plugin. |
 | [local_web_app](./contents/utils/local_web_app.html) | Local Web App | Used to open the `.local_html` file. |
 
 ## 🚀List of add-ins
