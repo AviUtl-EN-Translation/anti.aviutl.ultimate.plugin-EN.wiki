@@ -1,6 +1,7 @@
 # 🎉Ultimate Plugin
 
 * This is [aviutl](https://spring-fragrance.mints.ne.jp/aviutl/) plugin.
+* If you want to see it in Korean, [here](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Home%E2%80%90KR)
 
 ## ⚠Preparation
 
