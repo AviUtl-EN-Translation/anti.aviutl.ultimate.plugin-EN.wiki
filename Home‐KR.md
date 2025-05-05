@@ -13,7 +13,7 @@
 
 1. [Ultimate Plugin](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/releases/latest)을 다운로드합니다.
 2. zip 안의 `plugins` 폴더를 aviutl 폴더에 복사합니다.  
-   * 또는 zip 안의 `install.exe`를 실행하여 새 버전을 설치합니다. 사용법은 [여기](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Install)를 참조하세요.
+   * 또는 zip 안의 `install.exe`를 실행하여 새 버전을 설치합니다. 사용법은 [여기](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Install-KR)를 참조하세요.
 3. [`Python 실행 환경 다운로드`](https://github.com/hebiiro/anti.aviutl.ultimate.plugin/releases/tag/r36).
 4. 해당 zip의 `plugins` 폴더를 aviutl 폴더에 복사합니다.
 
