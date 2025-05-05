@@ -39,7 +39,7 @@
 
 1. aviutl을 일시적으로 종료합니다.
 2. `plugins\ultimate\ui\Ultimate Plugin configurations.html_local` 파일을 실행합니다.  
-   * `.html_local` 파일은 [『로컬 웹 앱』](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Local-Web-App)을 통해 실행해야 합니다.
+   * `.html_local` 파일은 [『로컬 웹 앱』](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Local-Web-App%E2%80%90KR)을 통해 실행해야 합니다.
 3. 또는 `config/ultimate.auf.json` 파일을 텍스트 에디터로 편집합니다.
    * 파일이 없을 경우 `config/default` 폴더에 있는 파일을  
      `config` 폴더로 복사한 후 편집하세요.
@@ -64,7 +64,7 @@
 | 내부 이름 | 일반 이름 | 기능 |
 |:---|:---|:---|
 | [install](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Install%E2%80%90KR) | Install | Ultimate Plugin을 설치합니다. |
-| [local_web_app](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Local-Web-App-KR) | 로컬 웹 앱 | `.html_local` 파일을 열기 위해 사용됩니다. |
+| [local_web_app](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Local-Web-App%E2%80%90KR) | 로컬 웹 앱 | `.html_local` 파일을 열기 위해 사용됩니다. |
 
 ## 🚀애드인 목록
 
