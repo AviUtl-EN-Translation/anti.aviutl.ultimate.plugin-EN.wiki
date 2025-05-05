@@ -70,7 +70,7 @@
 
 | 내부 이름 | 일반 이름 | 기능 |
 |:---|:---|:---|
-| [dark](./contents/addin/dark.html) | 다크 모드 | AviUtl을 다크 모드로 전환합니다. |
+| [dark](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Dark-Mode%E2%80%90KR) | 다크 모드 | AviUtl을 다크 모드로 전환합니다. |
 | [workspace](./contents/addin/workspace.html) | 워크스페이스 | AviUtl을 워크스페이스 형태로 전환합니다. |
 | [filer](./contents/addin/filer.html) | 파일 탐색기 | AviUtl 내에 탐색기를 표시합니다. |
 | [reboot](./contents/addin/reboot.html) | 재시작 | AviUtl을 재시작하는 등의 특수 명령을 실행합니다. |
