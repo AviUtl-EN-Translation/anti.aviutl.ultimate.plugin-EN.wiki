@@ -71,7 +71,7 @@ Sometime read the config file in the `assets/default` folder.
 
 | Internal Name | Common Name | Function |
 |:---|:---|:---|
-| [dark](./contents/addin/dark.html) | Dark Mode | Converts AviUtl to dark mode. |
+| [dark](https://github.com/AviUtl-EN-Translation/anti.aviutl.ultimate.plugin-EN/wiki/Dark-Mode) | Dark Mode | Converts AviUtl to dark mode. |
 | [workspace](./contents/addin/workspace.html) | Work Space | Converts AviUtl into a workspace. |
 | [filer](./contents/addin/filer.html) | Filer | Displays an explorer within AviUtl. |
 | [reboot](./contents/addin/reboot.html) | Reboot | Executes special commands such as restarting AviUtl. |
