@@ -6,8 +6,8 @@
 ## 💡 사용법
 
 1. `install.exe`를 실행합니다.
-2. `Install Ultimate Plugin`가 표시됩니다.
-   * ![image](https://github.com/user-attachments/assets/2b58b92f-4846-4b9a-b499-6bff960ac440)
+2. `Install Ultimate Plugin`가 표시됩니다. <br>
+![image](https://github.com/user-attachments/assets/2b58b92f-4846-4b9a-b499-6bff960ac440)
    * `Select aviutl.exe for installation` ✏️ 오른쪽 버튼을 눌러 설치할 폴더에 있는 `aviutl.exe`를 선택합니다.
    * `Install new version` ✏️ 얼티밋 플러그인을 설치합니다.
    * `Uninstall old version` ✏️ 이전 버전의 얼티밋 플러그인 또는 충돌하는 플러그인을 제거합니다.
